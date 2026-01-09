@@ -28,7 +28,7 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
+   git clone https://github.com/Rohitsingh910/customer-shopping-behavior-analysis
    cd customer-trends-data-analysis-SQL-Python-PowerBI
    ```
 2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
@@ -73,19 +73,15 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 MIT — feel free to fork, star, and use in your portfolio.
 
 ## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
+Hey, I’m Rohit, Aspiring a Data Analyst, Software Developer and Java Full Stack Engineer (CSE, 2025) with a strong foundation in Java, React.js, and modern web technologies, seeking opportunities in leading MNCs such as TCS, Infosys, Deloitte, Microsoft, and other global organizations.
+
+I am an Ex-Intern at TechSaksham (AICTE – Microsoft & SAP CSR Initiative), where I worked with Microsoft Azure Cognitive Services to build AI-driven solutions. I have also gained hands-on experience through internships in Web Development, Full Stack Java, and Ethical Hacking, strengthening my understanding of real-world software development and secure systems.
 
  ### 🚀 Stay Connected & Join my Data Community
 If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
 
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
 
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
-
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
+💼 LinkedIn: [Rohit]https://www.linkedin.com/in/rohit-singh910/
 - Let’s connect professionally and grow your data career
 
 
